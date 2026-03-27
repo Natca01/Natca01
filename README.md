@@ -7,13 +7,13 @@
 
 ## 🚀 About Me
 
-[cite_start]I am a **Strategic Data Analyst** with a background in Computer Science and Engineering[cite: 4, 57]. [cite_start]I specialize in bridging the gap between technical data infrastructure and high-level business decisions[cite: 5]. [cite_start]My work focuses on defining key metrics, building interactive BI dashboards, and automating complex reporting to drive ROI[cite: 4, 32].
+I am a **Strategic Data Analyst** with a background in Computer Science and Engineering. I specialize in bridging the gap between technical data infrastructure and high-level business decisions. My work focuses on defining key metrics, building interactive BI dashboards, and automating complex reporting to drive ROI.
 
-- [cite_start]🔭 **Current Role:** Data Analyst & Data Engineer at **Merca Applied Sciences**[cite: 13, 15].
-- [cite_start]📈 **Business Impact:** Leveraged data to support executive decisions leading to **15% business growth**.
-- [cite_start]🛠️ **Expertise:** ETL Pipelines, Predictive Modeling (XGBoost, BigQuery ML), and Customer Segmentation[cite: 8, 17, 51].
-- [cite_start]🎯 **Current Focus:** Advanced Product Analytics, A/B Testing, and Cloud Data Infrastructure[cite: 9].
-- [cite_start]📍 **Based in:** Gurugram / Jalandhar, India[cite: 3, 27].
+- 🔭 **Current Role:** Data Analyst & Data Engineer at **Merca Applied Sciences**.
+- 📈 **Business Impact:** Leveraged data to support executive decisions leading to **15% business growth**.
+- 🛠️ **Expertise:** ETL Pipelines, Predictive Modeling (XGBoost, BigQuery ML), and Customer Segmentation.
+- 🎯 **Current Focus:** Advanced Product Analytics, A/B Testing, and Cloud Data Infrastructure.
+- 📍 **Based in:** Gurugram / Jalandhar, India.
 
 ---
 
@@ -36,10 +36,10 @@
 
 ## 🏆 Professional Highlights
 
-* [cite_start]**Automation & Efficiency:** Eliminated **152+ hours/year** of manual work through SQL and Looker Studio automation[cite: 20, 21].
-* [cite_start]**Performance Optimization:** Reduced query execution times by **30%** through optimized SQL views and data modeling[cite: 22].
-* [cite_start]**Product Analytics:** Pinpointed funnel drop-off zones, elevating activation rates by **20%**[cite: 31].
-* [cite_start]**Data Engineering:** Engineered Python-based scrapers and scalable BigQuery pipelines for unified digital performance reporting[cite: 16, 23, 38].
+* **Automation & Efficiency:** Eliminated **152+ hours/year** of manual work through SQL and Looker Studio automation.
+* **Performance Optimization:** Reduced query execution times by **30%** through optimized SQL views and data modeling.
+* **Product Analytics:** Pinpointed funnel drop-off zones, elevating activation rates by **20%**.
+* **Data Engineering:** Engineered Python-based scrapers and scalable BigQuery pipelines for unified digital performance reporting.
 
 ---
 
